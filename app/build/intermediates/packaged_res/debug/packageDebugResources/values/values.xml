@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="launcher_background">#071B1E</color>
+    <style name="Theme.NammaYantraShare" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#071B1E</item>
+        <item name="android:navigationBarColor">#071B1E</item>
+    </style>
+</resources>
